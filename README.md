@@ -10,7 +10,7 @@ Predict diabetes using PIMA dataset with Support Vector Machine algorithm.
 
 ## Dataset
 - PIMA Diabetes Dataset
-- 768 samples, 8 features
+- 768 samples, 9 features
 - Binary classification (diabetic/non-diabetic)
 
 ## Results
